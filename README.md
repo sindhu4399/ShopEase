@@ -4,14 +4,14 @@ ShopEase is a polished, mobile-first storefront built with React and Vite. It de
 
 ## Screenshots
 
-The images below are clearly marked placeholders. See [`screenshots/README.md`](screenshots/README.md) for capture guidance and the filenames to use when replacing them with real screenshots.
+These are real screenshots captured from the production build. See [`screenshots/README.md`](screenshots/README.md) for capture details and instructions for refreshing them.
 
 <p align="center">
-  <img src="screenshots/homepage-placeholder.svg" width="48%" alt="Homepage screenshot placeholder" />
-  <img src="screenshots/shop-placeholder.svg" width="48%" alt="Shop screenshot placeholder" />
-  <img src="screenshots/product-details-placeholder.svg" width="48%" alt="Product details screenshot placeholder" />
-  <img src="screenshots/cart-placeholder.svg" width="48%" alt="Cart screenshot placeholder" />
-  <img src="screenshots/checkout-placeholder.svg" width="48%" alt="Checkout screenshot placeholder" />
+  <img src="screenshots/homepage.png" width="48%" alt="ShopEase homepage" />
+  <img src="screenshots/shop.png" width="48%" alt="ShopEase jewelry shop with category filter and product cards" />
+  <img src="screenshots/product-details.png" width="48%" alt="ShopEase product details page" />
+  <img src="screenshots/cart.png" width="48%" alt="ShopEase cart with quantity and price summary" />
+  <img src="screenshots/checkout.png" width="48%" alt="ShopEase demo checkout form and order summary" />
 </p>
 
 ## Features

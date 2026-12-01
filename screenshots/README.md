@@ -1,13 +1,18 @@
-# ShopEase screenshot guide
+# ShopEase screenshots
 
-Replace each `*-placeholder.svg` image with a real screenshot captured from the running app. Save the screenshots as PNG files with these names:
+The PNGs in this folder are real captures of the production build at a 1440px desktop viewport. They are embedded in the project README.
 
-- `homepage.png` — homepage at desktop width (about 1440 × 900), showing the hero and category cards.
-- `shop.png` — shop page with products visible and a category or sort control in view.
-- `product-details.png` — a product detail page with its image, title, price, quantity, and add-to-bag action.
-- `cart.png` — cart with at least one product, quantity control, and order summary visible.
-- `checkout.png` — demo checkout form and order summary. Use only fake test details; do not capture personal information.
+- `homepage.png` — hero and category cards.
+- `shop.png` — jewelry category filter and product listings.
+- `product-details.png` — product image, rating, price, and purchase controls.
+- `cart.png` — two units of a demo product and the calculated order summary.
+- `checkout.png` — checkout form with fake sample details and the demo-payment notice.
 
-For a consistent portfolio set, use the same desktop viewport and browser zoom for all five images. Capture a clean page without open menus, dialogs, browser developer tools, personal data, or transient toast notifications. The app can be started with `npm ci` followed by `npm run dev`. The checkout screenshot should show the demo-payment notice.
+## Refreshing the screenshots
 
-After adding the PNG files, update the image paths in the README from `*-placeholder.svg` to the corresponding `.png` filename, then remove the SVG placeholders.
+1. Run `npm ci`, `npm run build`, then `npm run preview`.
+2. Capture these routes at a consistent desktop width: `/`, `/shop?category=jewelery`, and `/product/2`.
+3. Add a product to the bag before capturing `/cart` and `/checkout`; use only fictional details in checkout.
+4. Save captures over the matching PNG filenames. Keep browser chrome, developer tools, open menus, and transient toasts out of the images.
+
+The checkout image uses fictional sample information only. No real customer information should be included.
