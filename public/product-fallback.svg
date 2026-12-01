@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title">
+  <title id="title">ShopEase product image unavailable</title>
+  <rect width="600" height="600" fill="#f3f1e9"/>
+  <circle cx="300" cy="270" r="112" fill="#e5e9dd"/>
+  <path d="M253 281h94l10 91H243l10-91Z" fill="#829276"/>
+  <path d="M270 281c0-20 13-34 30-34s30 14 30 34" fill="none" stroke="#829276" stroke-width="12" stroke-linecap="round"/>
+  <text x="300" y="430" fill="#526550" font-family="Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle">SHOP<span fill="#d78c62">EASE</span></text>
+  <text x="300" y="466" fill="#899386" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">A good find, coming soon</text>
+</svg>
